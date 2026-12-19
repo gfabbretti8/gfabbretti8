@@ -15,4 +15,4 @@ Papers on reversible debugging and semantics for Erlang and on behavioural theor
 
 ## Elsewhere
 
-[Website](https://gfabbretti8.github.io) · [LinkedIn](https://www.linkedin.com/in/giovanni-fabbretti-bb8274147) · [ORCID](https://orcid.org/0000-0003-3002-0697) · [DBLP](https://dblp.org/pid/296/0034.html)
+[Website](https://gfabbretti8.github.io) · [LinkedIn](https://www.linkedin.com/in/giovanni-fabbretti) · [ORCID](https://orcid.org/0000-0003-3002-0697) · [DBLP](https://dblp.org/pid/296/0034.html)
